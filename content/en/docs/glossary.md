@@ -111,10 +111,10 @@ spec:
     requests:
       cpu: '0.5'
       memory: 256Mi
-  env:
-    - name: ENV_VAR1
+  variables:
+    - name: variable1
       value: value1
-    - name: ENV_VAR2
+    - name: variable2
       value: value2
   # Add any other user-defined values here
 ```
@@ -129,8 +129,9 @@ In this updated example, we have added additional customization options:
   that are created.
 - `resources`: You can specify resource limits and requests for CPU and memory. Adjust the values
   according to your application's resource requirements.
-- `env`: You can define environment variables for your SpinApp. Add as many environment variables as
-  needed, providing the name and value for each.
+- `variables`: You can define application variables for your SpinApp. Add as many variables as
+  needed, providing the name and value for each. For more options, see
+  [Assigning variables to a SpinApp]({{< ref "assigning-variables" >}}).
 
 To apply the changes, save the YAML file (e.g. `updated-spinapp.yaml`) and then apply it to your
 Kubernetes cluster using the following command:
