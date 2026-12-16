@@ -80,7 +80,7 @@ We then need to install Runtime Class Manager because it is not yet included wit
 microk8s helm upgrade --install runtime-class-manager  \
   --namespace runtime-class-manager \
   --create-namespace \
-  --version 0.2.0 \
+  --version 0.3.0 \
   oci://ghcr.io/spinframework/charts/runtime-class-manager
 
 # Create Shim resource for installing the containerd-shim-spin binary
